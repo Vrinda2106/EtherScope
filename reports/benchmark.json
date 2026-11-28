@@ -1,0 +1,16 @@
+{
+    "packets": 100000,
+    "runs": 5,
+    "validation_errors": 0,
+    "execution_times": [
+        0.13997095893137157,
+        0.14243312506005168,
+        0.1527230420615524,
+        0.15002525004092604,
+        0.15707929199561477
+    ],
+    "average_seconds": 0.1484463336179033,
+    "median_seconds": 0.15002525004092604,
+    "packets_per_second": 666554.46,
+    "captured_mib_per_second": 38.14
+}

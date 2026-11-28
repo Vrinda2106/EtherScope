@@ -1,0 +1,21 @@
+{
+    "capture": "test.pcap",
+    "generated_at": "2026-11-28T21:46:03.750537",
+    "total_packets": 4,
+    "packets_without_parsing_errors": 3,
+    "malformed_packets": 1,
+    "captured_bytes": 190,
+    "error_percentage": 25.0,
+    "protocol_counts": {
+        "IPv4": 2,
+        "UDP": 2,
+        "ARP": 1,
+        "VLAN": 1
+    },
+    "vlan_ids": {
+        "100": 1
+    },
+    "diagnostics": {
+        "Ethernet header too short": 1
+    }
+}
